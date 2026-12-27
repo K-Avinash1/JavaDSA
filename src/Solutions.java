@@ -75,7 +75,7 @@ public class Solutions {
 
     public static void main(String[] args) {
         int arr[] = {1,4,5,3,7,9};
-        System.out.println("The number of Strictyly Incresing subarrays are : " + countIncreasing(arr));
+        System.out.println("The number of Strictly Increasing subarrays are : " + countIncreasing(arr));
     }
 }
 */
